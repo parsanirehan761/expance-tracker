@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --background: #fbfaff;
+  --foreground: #17152b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.dark body {
+  --background: #0b1020;
+  --foreground: #f8fafc;
+}
+
+.dark .bg-white {
+  background-color: #131a2a !important;
+}
+
+.dark .bg-\[\#fbfaff\] {
+  background-color: #0b1020 !important;
+}
+
+.dark .bg-\[\#f9f7ff\],
+.dark .bg-\[\#f7f5fc\],
+.dark .bg-\[\#f8f6fd\] {
+  background-color: #182033 !important;
+}
+
+.dark .text-ink {
+  color: #f8fafc !important;
+}
+
+.dark .text-slate-700,
+.dark .text-slate-600 {
+  color: #cbd5e1 !important;
+}
+
+.dark .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+.dark .border-violet-100,
+.dark .border-slate-100,
+.dark .border-slate-200 {
+  border-color: rgba(148, 163, 184, 0.17) !important;
+}
+
+.dark .bg-slate-50 {
+  background-color: #111827 !important;
+}
+
+::selection {
+  background: #ddd2ff;
+  color: #30215e;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.aurora {
+  background:
+    radial-gradient(ellipse at 12% 20%, rgba(197, 177, 255, 0.5), transparent 36%),
+    radial-gradient(ellipse at 88% 14%, rgba(179, 204, 255, 0.42), transparent 32%),
+    radial-gradient(ellipse at 72% 82%, rgba(224, 207, 255, 0.42), transparent 38%);
+}
+
+.grid-dots {
+  background-image: radial-gradient(rgba(112, 87, 177, 0.14) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.dashboard-grid {
+  background-image:
+    linear-gradient(rgba(132, 109, 201, 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(132, 109, 201, 0.09) 1px, transparent 1px);
+  background-size: 100% 42px, 56px 100%;
+}
+
+.line-chart {
+  filter: drop-shadow(0 5px 9px rgba(108, 63, 216, 0.15));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
